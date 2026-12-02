@@ -1,85 +1,85 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02 13:55",
+  "generatedAt": "2026-12-03 01:27",
   "marketGroups": [
     {
       "title": "A股",
-      "status": "盘中 · 12/02",
+      "status": "收盘 · 12/02",
       "rows": [
         {
           "symbol": "sh000001",
           "name": "上证指数",
-          "value": 3676.55,
-          "pct": 0.64,
-          "time": "20261202135518"
+          "value": 3667.76,
+          "pct": 0.4,
+          "time": "20261202161427"
         },
         {
           "symbol": "sz399001",
           "name": "深证成指",
-          "value": 11098.33,
-          "pct": 0.88,
-          "time": "20261202135518"
+          "value": 11062.43,
+          "pct": 0.55,
+          "time": "20261202161433"
         },
         {
           "symbol": "sz399006",
           "name": "创业板指",
-          "value": 2494.36,
-          "pct": 1.02,
-          "time": "20261202135518"
+          "value": 2484.3,
+          "pct": 0.62,
+          "time": "20261202161448"
         },
         {
           "symbol": "sh000688",
           "name": "科创50",
-          "value": 1410.11,
-          "pct": 2.8,
-          "time": "20261202135518"
+          "value": 1397.74,
+          "pct": 1.9,
+          "time": "20261202161409"
         }
       ]
     },
     {
       "title": "港股与期指",
-      "status": "盘中 · 12/02",
+      "status": "收盘 · 12/02",
       "rows": [
         {
           "symbol": "hkHSI",
           "name": "恒生指数",
-          "value": 22630.4,
-          "pct": -0.75,
-          "time": "2026/12/02 13:40:19"
+          "value": 22663.35,
+          "pct": -0.6,
+          "time": "2026/12/02 18:31:07"
         },
         {
           "symbol": "hkHSTECH",
           "name": "恒生科技指数",
-          "value": 3547.48,
-          "pct": -1.1,
-          "time": "2026/12/02 13:40:18"
+          "value": 3540.35,
+          "pct": -1.3,
+          "time": "2026/12/02 16:08:32"
         }
       ]
     },
     {
       "title": "美股",
-      "status": "收盘 · 12/01 美东",
+      "status": "盘中 · 12/02 美东",
       "rows": [
         {
           "symbol": "usDJI",
           "name": "道琼斯",
-          "value": 50935.33,
-          "pct": 0.22,
-          "time": "2026-12-01 16:50:31"
+          "value": 51308.58,
+          "pct": 0.73,
+          "time": "2026-12-02 12:27:40"
         },
         {
           "symbol": "usINX",
           "name": "标普500",
-          "value": 7404.2,
-          "pct": 0.81,
-          "time": "2026-12-01 16:50:35"
+          "value": 7409.94,
+          "pct": 0.08,
+          "time": "2026-12-02 12:27:40"
         },
         {
           "symbol": "usIXIC",
           "name": "纳斯达克",
-          "value": 24800.05,
-          "pct": 1.31,
-          "time": "2026-12-01 17:15:59"
+          "value": 24689.33,
+          "pct": -0.45,
+          "time": "2026-12-02 12:27:40"
         }
       ]
     }
@@ -87,48 +87,48 @@
   "macro": [
     {
       "symbol": "102.CL00Y",
-      "value": 87.03,
-      "pct": 0.72,
+      "value": 86.52,
+      "pct": 0.12,
       "note": "美元/桶"
     },
     {
       "symbol": "112.B00Y",
-      "value": 95.42,
-      "pct": 0.67,
+      "value": 94.83,
+      "pct": 0.04,
       "note": "美元/桶"
     },
     {
       "symbol": "101.GC00Y",
-      "value": 3616.91,
-      "pct": -0.3,
+      "value": 3674.58,
+      "pct": 1.29,
       "note": "美元/盎司"
     },
     {
       "symbol": "101.HG00Y",
-      "value": 5.6042,
-      "pct": 0.31,
+      "value": 5.6522,
+      "pct": 1.17,
       "note": "美元/磅"
     }
   ],
   "stocks": [
     {
       "id": "601168",
-      "price": 25.78,
+      "price": 25.88,
       "previousClose": 25.97,
       "open": 25.75,
       "high": 26.0,
       "low": 25.28,
-      "change": -0.19,
-      "changePct": -0.73,
-      "amount": "7.86 亿元",
-      "turnover": "1.29%",
-      "pe": "8.21×",
-      "pb": "2.45×",
-      "marketCap": "614.3 亿元",
+      "change": -0.09,
+      "changePct": -0.35,
+      "amount": "9.80 亿元",
+      "turnover": "1.60%",
+      "pe": "8.24×",
+      "pb": "2.46×",
+      "marketCap": "616.7 亿元",
       "openBias": "平开偏强",
-      "openProbability": 56,
+      "openProbability": 61,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "25.43—26.13",
+      "openRange": "25.53—26.23",
       "openTrigger": "守住 26.20 元是短线确认信号",
       "volatilityLevel": "中高",
       "volatilityWidth": 68,
@@ -141,7 +141,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "MA20",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 25.78 元，较昨收 -0.73%，收盘位于日内振幅的 69% 位置。当前 RSI(14) 约 37.7，MACD柱体为 +0.685；仍低于 MA20，趋势仍需确认。",
+      "thesis": "今日收盘 25.88 元，较昨收 -0.35%，收盘位于日内振幅的 83% 位置。当前 RSI(14) 约 38.2，MACD柱体为 +0.700；仍低于 MA20，趋势仍需确认。",
       "signals": [
         [
           "收盘位置",
@@ -167,30 +167,30 @@
       "movingAverages": [
         [
           "MA5",
-          25.68,
-          0.39
+          25.7,
+          0.7
         ],
         [
           "MA10",
-          25.2,
-          2.31
+          25.21,
+          2.66
         ],
         [
           "MA20",
           26.2,
-          -1.6
+          -1.24
         ],
         [
           "MA60",
           31.79,
-          -18.9
+          -18.59
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 25.43—26.13 元附近，围绕 25.78 元上下换手。",
+          "description": "开盘在 25.53—26.23 元附近，围绕 25.88 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 23.61 元，视为正常整理"
         },
         {
@@ -281,35 +281,35 @@
         ],
         [
           "1359",
-          25.78
+          25.74
         ],
         [
           "1409",
-          25.78
+          25.77
         ],
         [
           "1419",
-          25.78
+          25.75
         ],
         [
           "1429",
-          25.78
+          25.88
         ],
         [
           "1439",
-          25.78
+          25.87
         ],
         [
           "1449",
-          25.78
+          25.85
         ],
         [
           "1459",
-          25.78
+          25.89
         ],
         [
           "1500",
-          25.78
+          25.88
         ]
       ],
       "daily": [
@@ -435,7 +435,7 @@
         ],
         [
           "12-02",
-          25.78
+          25.88
         ]
       ],
       "history": {
@@ -453,22 +453,22 @@
     },
     {
       "id": "601179",
-      "price": 10.6,
+      "price": 10.59,
       "previousClose": 10.54,
       "open": 10.55,
       "high": 10.68,
       "low": 10.49,
-      "change": 0.06,
-      "changePct": 0.57,
-      "amount": "4.36 亿元",
-      "turnover": "0.80%",
-      "pe": "36.59×",
+      "change": 0.05,
+      "changePct": 0.47,
+      "amount": "5.54 亿元",
+      "turnover": "1.02%",
+      "pe": "36.55×",
       "pb": "2.30×",
-      "marketCap": "543.3 亿元",
+      "marketCap": "542.8 亿元",
       "openBias": "平开偏强",
       "openProbability": 56,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "10.49—10.71",
+      "openRange": "10.48—10.70",
       "openTrigger": "守住 11.45 元是短线确认信号",
       "volatilityLevel": "中等",
       "volatilityWidth": 52,
@@ -481,7 +481,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 10.60 元，较昨收 +0.57%，收盘位于日内振幅的 58% 位置。当前 RSI(14) 约 47.5，MACD柱体为 +0.114；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 10.59 元，较昨收 +0.47%，收盘位于日内振幅的 53% 位置。当前 RSI(14) 约 47.2，MACD柱体为 +0.112；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -508,29 +508,29 @@
         [
           "MA5",
           10.34,
-          2.51
+          2.46
         ],
         [
           "MA10",
           10.28,
-          3.13
+          3.06
         ],
         [
           "MA20",
           10.55,
-          0.45
+          0.36
         ],
         [
           "MA60",
           11.26,
-          -5.86
+          -5.95
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 10.49—10.71 元附近，围绕 10.60 元上下换手。",
+          "description": "开盘在 10.48—10.70 元附近，围绕 10.59 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 9.60 元，视为正常整理"
         },
         {
@@ -621,15 +621,15 @@
         ],
         [
           "1359",
-          10.61
+          10.62
         ],
         [
           "1409",
-          10.61
+          10.59
         ],
         [
           "1419",
-          10.61
+          10.59
         ],
         [
           "1429",
@@ -637,19 +637,19 @@
         ],
         [
           "1439",
-          10.61
+          10.6
         ],
         [
           "1449",
-          10.61
+          10.56
         ],
         [
           "1459",
-          10.61
+          10.59
         ],
         [
           "1500",
-          10.61
+          10.59
         ]
       ],
       "daily": [
@@ -775,7 +775,7 @@
         ],
         [
           "12-02",
-          10.61
+          10.59
         ]
       ],
       "history": {
@@ -793,22 +793,22 @@
     },
     {
       "id": "603400",
-      "price": 32.4,
+      "price": 32.33,
       "previousClose": 31.88,
       "open": 31.9,
       "high": 32.64,
       "low": 31.9,
-      "change": 0.52,
-      "changePct": 1.63,
-      "amount": "0.33 亿元",
-      "turnover": "2.84%",
-      "pe": "58.59×",
-      "pb": "3.50×",
-      "marketCap": "42.1 亿元",
+      "change": 0.45,
+      "changePct": 1.41,
+      "amount": "0.43 亿元",
+      "turnover": "3.69%",
+      "pe": "58.46×",
+      "pb": "3.49×",
+      "marketCap": "42.0 亿元",
       "openBias": "平开偏强",
       "openProbability": 56,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "31.88—32.92",
+      "openRange": "31.81—32.85",
       "openTrigger": "守住 36.60 元是短线确认信号",
       "volatilityLevel": "中高",
       "volatilityWidth": 68,
@@ -821,12 +821,12 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 32.40 元，较昨收 +1.63%，收盘位于日内振幅的 68% 位置。当前 RSI(14) 约 41.0，MACD柱体为 +0.973；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 32.33 元，较昨收 +1.41%，收盘位于日内振幅的 58% 位置。当前 RSI(14) 约 40.8，MACD柱体为 +0.963；仍低于 MA20，趋势仍需确认。",
       "signals": [
         [
           "收盘位置",
-          "偏强",
-          "positive-signal"
+          "中性",
+          "neutral-signal"
         ],
         [
           "短均线",
@@ -847,30 +847,30 @@
       "movingAverages": [
         [
           "MA5",
-          30.93,
-          4.74
+          30.92,
+          4.56
         ],
         [
           "MA10",
           30.34,
-          6.78
+          6.57
         ],
         [
           "MA20",
           32.36,
-          0.12
+          -0.09
         ],
         [
           "MA60",
           40.2,
-          -19.41
+          -19.58
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 31.88—32.92 元附近，围绕 32.40 元上下换手。",
+          "description": "开盘在 31.81—32.85 元附近，围绕 32.33 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 27.18 元，视为正常整理"
         },
         {
@@ -961,35 +961,35 @@
         ],
         [
           "1359",
-          32.41
+          32.38
         ],
         [
           "1409",
-          32.41
+          32.25
         ],
         [
           "1419",
-          32.41
+          32.35
         ],
         [
           "1429",
-          32.41
+          32.39
         ],
         [
           "1439",
-          32.41
+          32.34
         ],
         [
           "1449",
-          32.41
+          32.3
         ],
         [
           "1459",
-          32.41
+          32.32
         ],
         [
           "1500",
-          32.41
+          32.33
         ]
       ],
       "daily": [
@@ -1115,7 +1115,7 @@
         ],
         [
           "12-02",
-          32.4
+          32.33
         ]
       ],
       "history": {
@@ -1126,29 +1126,29 @@
       "sector": "通用设备",
       "business": "高端制造与设备需求",
       "_analysis": {
-        "score": 5,
+        "score": 3,
         "driver": "高端制造与设备需求",
         "watch": "27.18 元支撑与 36.60 元压力"
       }
     },
     {
       "id": "002475",
-      "price": 49.89,
+      "price": 49.61,
       "previousClose": 50.03,
       "open": 50.53,
       "high": 51.65,
       "low": 49.08,
-      "change": -0.14,
-      "changePct": -0.28,
-      "amount": "34.92 亿元",
-      "turnover": "0.95%",
-      "pe": "21.31×",
-      "pb": "3.22×",
-      "marketCap": "3864.6 亿元",
+      "change": -0.42,
+      "changePct": -0.84,
+      "amount": "42.32 亿元",
+      "turnover": "1.15%",
+      "pe": "21.19×",
+      "pb": "3.20×",
+      "marketCap": "3843.1 亿元",
       "openBias": "平开偏强",
       "openProbability": 56,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "49.23—50.55",
+      "openRange": "48.95—50.27",
       "openTrigger": "守住 53.10 元是短线确认信号",
       "volatilityLevel": "中高",
       "volatilityWidth": 68,
@@ -1161,7 +1161,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 49.89 元，较昨收 -0.28%，收盘位于日内振幅的 32% 位置。当前 RSI(14) 约 47.0，MACD柱体为 +0.662；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 49.61 元，较昨收 -0.84%，收盘位于日内振幅的 21% 位置。当前 RSI(14) 约 46.2，MACD柱体为 +0.625；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -1187,30 +1187,30 @@
       "movingAverages": [
         [
           "MA5",
-          49.59,
-          0.61
+          49.53,
+          0.16
         ],
         [
           "MA10",
-          48.21,
-          3.48
+          48.18,
+          2.96
         ],
         [
           "MA20",
-          49.07,
-          1.67
+          49.05,
+          1.13
         ],
         [
           "MA60",
-          49.93,
-          -0.07
+          49.92,
+          -0.62
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 49.23—50.55 元附近，围绕 49.89 元上下换手。",
+          "description": "开盘在 48.95—50.27 元附近，围绕 49.61 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 44.52 元，视为正常整理"
         },
         {
@@ -1301,35 +1301,35 @@
         ],
         [
           "1359",
-          49.89
+          49.74
         ],
         [
           "1409",
-          49.89
+          49.62
         ],
         [
           "1419",
-          49.89
+          49.55
         ],
         [
           "1429",
-          49.89
+          49.55
         ],
         [
           "1439",
-          49.89
+          49.83
         ],
         [
           "1449",
-          49.89
+          49.6
         ],
         [
           "1459",
-          49.89
+          49.61
         ],
         [
           "1500",
-          49.89
+          49.61
         ]
       ],
       "daily": [
@@ -1455,7 +1455,7 @@
         ],
         [
           "12-02",
-          49.89
+          49.61
         ]
       ],
       "history": {
@@ -1473,22 +1473,22 @@
     },
     {
       "id": "601899",
-      "price": 24.24,
+      "price": 24.26,
       "previousClose": 24.75,
       "open": 24.33,
       "high": 24.55,
       "low": 23.91,
-      "change": -0.51,
-      "changePct": -2.06,
-      "amount": "43.12 亿元",
-      "turnover": "0.87%",
-      "pe": "9.02×",
+      "change": -0.49,
+      "changePct": -1.98,
+      "amount": "52.68 亿元",
+      "turnover": "1.06%",
+      "pe": "9.03×",
       "pb": "3.09×",
-      "marketCap": "6445.6 亿元",
+      "marketCap": "6450.9 亿元",
       "openBias": "低开修复",
       "openProbability": 47,
       "openDescription": "收盘仍未完全摆脱短中期均线压力，次日若低开，需要观察低位买盘能否迅速承接。",
-      "openRange": "23.93—24.55",
+      "openRange": "23.95—24.57",
       "openTrigger": "收复 25.62 元是短线确认信号",
       "volatilityLevel": "中高",
       "volatilityWidth": 68,
@@ -1501,7 +1501,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "MA20",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 24.24 元，较昨收 -2.06%，收盘位于日内振幅的 52% 位置。当前 RSI(14) 约 33.1，MACD柱体为 +0.208；仍低于 MA20，趋势仍需确认。",
+      "thesis": "今日收盘 24.26 元，较昨收 -1.98%，收盘位于日内振幅的 55% 位置。当前 RSI(14) 约 33.2，MACD柱体为 +0.213；仍低于 MA20，趋势仍需确认。",
       "signals": [
         [
           "收盘位置",
@@ -1528,29 +1528,29 @@
         [
           "MA5",
           24.5,
-          -1.05
+          -0.99
         ],
         [
           "MA10",
-          24.05,
-          0.78
+          24.06,
+          0.85
         ],
         [
           "MA20",
           25.62,
-          -5.38
+          -5.31
         ],
         [
           "MA60",
           28.79,
-          -15.81
+          -15.74
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 23.93—24.55 元附近，围绕 24.24 元上下换手。",
+          "description": "开盘在 23.95—24.57 元附近，围绕 24.26 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 22.56 元，视为正常整理"
         },
         {
@@ -1641,35 +1641,35 @@
         ],
         [
           "1359",
-          24.23
+          24.22
         ],
         [
           "1409",
-          24.23
+          24.27
         ],
         [
           "1419",
-          24.23
+          24.18
         ],
         [
           "1429",
-          24.23
+          24.26
         ],
         [
           "1439",
-          24.23
+          24.29
         ],
         [
           "1449",
-          24.23
+          24.28
         ],
         [
           "1459",
-          24.23
+          24.26
         ],
         [
           "1500",
-          24.23
+          24.26
         ]
       ],
       "daily": [
@@ -1795,7 +1795,7 @@
         ],
         [
           "12-02",
-          24.23
+          24.26
         ]
       ],
       "history": {
@@ -1813,40 +1813,40 @@
     },
     {
       "id": "002384",
-      "price": 90.21,
+      "price": 89.08,
       "previousClose": 88.19,
       "open": 90.01,
       "high": 91.5,
       "low": 87.8,
-      "change": 2.02,
-      "changePct": 2.29,
-      "amount": "102.24 亿元",
-      "turnover": "8.21%",
-      "pe": "32.22×",
-      "pb": "6.67×",
-      "marketCap": "1756.4 亿元",
+      "change": 0.89,
+      "changePct": 1.01,
+      "amount": "124.57 亿元",
+      "turnover": "10.02%",
+      "pe": "31.81×",
+      "pb": "6.58×",
+      "marketCap": "1734.4 亿元",
       "openBias": "平开偏强",
       "openProbability": 56,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "88.51—91.91",
+      "openRange": "87.38—90.78",
       "openTrigger": "守住 100.86 元是短线确认信号",
       "volatilityLevel": "高",
       "volatilityWidth": 82,
-      "volatilityText": "近14日平均真实波幅约 6.7%",
+      "volatilityText": "近14日平均真实波幅约 6.8%",
       "trendLabel": "短线转强",
       "fundamentalPill": "估值偏高",
       "support1": "66.04",
       "resistance1": "100.86",
-      "resistance2": "127.30",
+      "resistance2": "127.28",
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 90.21 元，较昨收 +2.29%，收盘位于日内振幅的 65% 位置。当前 RSI(14) 约 46.8，MACD柱体为 +9.017；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 89.08 元，较昨收 +1.01%，收盘位于日内振幅的 35% 位置。当前 RSI(14) 约 45.7，MACD柱体为 +8.861；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
-          "偏强",
-          "positive-signal"
+          "偏弱",
+          "negative-signal"
         ],
         [
           "短均线",
@@ -1867,37 +1867,37 @@
       "movingAverages": [
         [
           "MA5",
-          83.69,
-          7.79
+          83.46,
+          6.73
         ],
         [
           "MA10",
-          77.17,
-          16.9
+          77.06,
+          15.6
         ],
         [
           "MA20",
-          79.79,
-          13.06
+          79.73,
+          11.72
         ],
         [
           "MA60",
-          127.3,
-          -29.14
+          127.28,
+          -30.01
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 88.51—91.91 元附近，围绕 90.21 元上下换手。",
+          "description": "开盘在 87.38—90.78 元附近，围绕 89.08 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 66.04 元，视为正常整理"
         },
         {
           "title": "放量向上确认",
           "tag": "强势",
           "description": "市场情绪延续，价格向上测试 100.86 元附近压力。",
-          "trigger": "放量站稳 100.86 元，下一观察位 127.30 元"
+          "trigger": "放量站稳 100.86 元，下一观察位 127.28 元"
         },
         {
           "title": "低开回踩支撑",
@@ -1981,35 +1981,35 @@
         ],
         [
           "1359",
-          90.21
+          89.89
         ],
         [
           "1409",
-          90.21
+          89.23
         ],
         [
           "1419",
-          90.21
+          89.47
         ],
         [
           "1429",
-          90.21
+          89.41
         ],
         [
           "1439",
-          90.21
+          89.39
         ],
         [
           "1449",
-          90.21
+          88.67
         ],
         [
           "1459",
-          90.21
+          89.08
         ],
         [
           "1500",
-          90.21
+          89.08
         ]
       ],
       "daily": [
@@ -2135,7 +2135,7 @@
         ],
         [
           "12-02",
-          90.21
+          89.08
         ]
       ],
       "history": {
@@ -2153,26 +2153,26 @@
     },
     {
       "id": "000657",
-      "price": 39.02,
+      "price": 39.23,
       "previousClose": 40.66,
       "open": 39.77,
       "high": 39.79,
       "low": 37.9,
-      "change": -1.64,
-      "changePct": -4.03,
-      "amount": "32.98 亿元",
-      "turnover": "5.84%",
-      "pe": "26.53×",
-      "pb": "7.25×",
-      "marketCap": "889.1 亿元",
+      "change": -1.43,
+      "changePct": -3.52,
+      "amount": "41.25 亿元",
+      "turnover": "7.29%",
+      "pe": "26.67×",
+      "pb": "7.29×",
+      "marketCap": "893.9 亿元",
       "openBias": "平开偏强",
-      "openProbability": 56,
+      "openProbability": 61,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "38.24—39.80",
+      "openRange": "38.45—40.01",
       "openTrigger": "守住 43.16 元是短线确认信号",
       "volatilityLevel": "高",
       "volatilityWidth": 82,
-      "volatilityText": "近14日平均真实波幅约 7.2%",
+      "volatilityText": "近14日平均真实波幅约 7.1%",
       "trendLabel": "短线转强",
       "fundamentalPill": "估值适中",
       "support1": "32.06",
@@ -2181,12 +2181,12 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 39.02 元，较昨收 -4.03%，收盘位于日内振幅的 59% 位置。当前 RSI(14) 约 46.1，MACD柱体为 +2.037；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 39.23 元，较昨收 -3.52%，收盘位于日内振幅的 70% 位置。当前 RSI(14) 约 46.5，MACD柱体为 +2.062；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
-          "中性",
-          "neutral-signal"
+          "偏强",
+          "positive-signal"
         ],
         [
           "短均线",
@@ -2207,30 +2207,30 @@
       "movingAverages": [
         [
           "MA5",
-          37.63,
-          3.68
+          37.68,
+          4.12
         ],
         [
           "MA10",
-          35.73,
-          9.21
+          35.75,
+          9.73
         ],
         [
           "MA20",
-          37.17,
-          4.97
+          37.18,
+          5.51
         ],
         [
           "MA60",
           46.25,
-          -15.62
+          -15.18
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 38.24—39.80 元附近，围绕 39.02 元上下换手。",
+          "description": "开盘在 38.45—40.01 元附近，围绕 39.23 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 32.06 元，视为正常整理"
         },
         {
@@ -2321,35 +2321,35 @@
         ],
         [
           "1359",
-          39.02
+          38.92
         ],
         [
           "1409",
-          39.02
+          39.49
         ],
         [
           "1419",
-          39.02
+          39.27
         ],
         [
           "1429",
-          39.02
+          39.35
         ],
         [
           "1439",
-          39.02
+          39.12
         ],
         [
           "1449",
-          39.02
+          39.18
         ],
         [
           "1459",
-          39.02
+          39.21
         ],
         [
           "1500",
-          39.02
+          39.23
         ]
       ],
       "daily": [
@@ -2475,7 +2475,7 @@
         ],
         [
           "12-02",
-          39.02
+          39.23
         ]
       ],
       "history": {
@@ -2493,40 +2493,40 @@
     },
     {
       "id": "603986",
-      "price": 248.33,
+      "price": 245.95,
       "previousClose": 242.63,
       "open": 247.0,
       "high": 251.11,
       "low": 241.0,
-      "change": 5.7,
-      "changePct": 2.35,
-      "amount": "80.53 亿元",
-      "turnover": "4.87%",
-      "pe": "15.03×",
-      "pb": "2.28×",
-      "marketCap": "1748.2 亿元",
+      "change": 3.32,
+      "changePct": 1.37,
+      "amount": "95.71 亿元",
+      "turnover": "5.79%",
+      "pe": "14.89×",
+      "pb": "2.25×",
+      "marketCap": "1731.4 亿元",
       "openBias": "平开偏强",
-      "openProbability": 61,
+      "openProbability": 56,
       "openDescription": "收盘站上短周期均线，动能有所改善；若开盘不明显放量低走，延续偏强的概率相对更高。",
-      "openRange": "244.09—252.57",
+      "openRange": "241.71—250.19",
       "openTrigger": "守住 273.68 元是短线确认信号",
       "volatilityLevel": "高",
       "volatilityWidth": 82,
-      "volatilityText": "近14日平均真实波幅约 6.1%",
+      "volatilityText": "近14日平均真实波幅约 6.2%",
       "trendLabel": "短线转强",
-      "fundamentalPill": "估值适中",
+      "fundamentalPill": "周期低估",
       "support1": "194.00",
       "resistance1": "273.68",
-      "resistance2": "297.79",
+      "resistance2": "297.75",
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 248.33 元，较昨收 +2.35%，收盘位于日内振幅的 73% 位置。当前 RSI(14) 约 46.2，MACD柱体为 +13.264；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 245.95 元，较昨收 +1.37%，收盘位于日内振幅的 49% 位置。当前 RSI(14) 约 45.3，MACD柱体为 +12.955；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
-          "偏强",
-          "positive-signal"
+          "中性",
+          "neutral-signal"
         ],
         [
           "短均线",
@@ -2540,44 +2540,44 @@
         ],
         [
           "活跃度",
-          "常态",
+          "较高",
           "neutral-signal"
         ]
       ],
       "movingAverages": [
         [
           "MA5",
-          228.99,
-          8.45
+          228.51,
+          7.63
         ],
         [
           "MA10",
-          219.5,
-          13.13
+          219.26,
+          12.17
         ],
         [
           "MA20",
-          230.12,
-          7.91
+          230.0,
+          6.93
         ],
         [
           "MA60",
-          297.79,
-          -16.61
+          297.75,
+          -17.4
         ]
       ],
       "scenarios": [
         {
           "title": "平开后震荡整固",
           "tag": "基准",
-          "description": "开盘在 244.09—252.57 元附近，围绕 248.33 元上下换手。",
+          "description": "开盘在 241.71—250.19 元附近，围绕 245.95 元上下换手。",
           "trigger": "开盘后 15 分钟不跌破 194.00 元，视为正常整理"
         },
         {
           "title": "放量向上确认",
           "tag": "强势",
           "description": "市场情绪延续，价格向上测试 273.68 元附近压力。",
-          "trigger": "放量站稳 273.68 元，下一观察位 297.79 元"
+          "trigger": "放量站稳 273.68 元，下一观察位 297.75 元"
         },
         {
           "title": "低开回踩支撑",
@@ -2661,35 +2661,35 @@
         ],
         [
           "1359",
-          248.33
+          247.73
         ],
         [
           "1409",
-          248.33
+          246.14
         ],
         [
           "1419",
-          248.33
+          246.33
         ],
         [
           "1429",
-          248.33
+          247.05
         ],
         [
           "1439",
-          248.33
+          246.82
         ],
         [
           "1449",
-          248.33
+          245.69
         ],
         [
           "1459",
-          248.33
+          245.95
         ],
         [
           "1500",
-          248.33
+          245.95
         ]
       ],
       "daily": [
@@ -2815,7 +2815,7 @@
         ],
         [
           "12-02",
-          248.33
+          245.95
         ]
       ],
       "history": {
@@ -2835,87 +2835,87 @@
   "marketSummaryCards": [
     {
       "region": "A股",
-      "status": "盘中 · 12/02",
+      "status": "收盘 · 12/02",
       "title": "成长风格明显领先",
       "metrics": [
         [
           "上证指数",
-          3676.55,
-          0.64
+          3667.76,
+          0.4
         ],
         [
           "深证成指",
-          11098.33,
-          0.88
+          11062.43,
+          0.55
         ],
         [
           "创业板指",
-          2494.36,
-          1.02
+          2484.3,
+          0.62
         ]
       ],
-      "note": "创业板与科创50平均涨跌幅 +1.91%，主板均值 +0.76%；下一阶段重点看成交额能否延续。"
+      "note": "创业板与科创50平均涨跌幅 +1.26%，主板均值 +0.48%；下一阶段重点看成交额能否延续。"
     },
     {
       "region": "港股",
-      "status": "盘中 · 12/02",
+      "status": "收盘 · 12/02",
       "title": "主板与科技分化有限",
       "metrics": [
         [
           "恒生指数",
-          22630.4,
-          -0.75
+          22663.35,
+          -0.6
         ],
         [
           "恒生科技指数",
-          3547.48,
-          -1.1
+          3540.35,
+          -1.3
         ]
       ],
-      "note": "恒生科技相对恒生指数 -0.35 个百分点；外围利率和人民币波动仍会影响修复持续性。"
+      "note": "恒生科技相对恒生指数 -0.70 个百分点；外围利率和人民币波动仍会影响修复持续性。"
     },
     {
       "region": "美股",
-      "status": "收盘 · 12/01 美东",
+      "status": "盘中 · 12/02 美东",
       "title": "分化加剧",
       "metrics": [
         [
           "道琼斯",
-          50935.33,
-          0.22
+          51308.58,
+          0.73
         ],
         [
           "标普500",
-          7404.2,
-          0.81
+          7409.94,
+          0.08
         ],
         [
           "纳斯达克",
-          24800.05,
-          1.31
+          24689.33,
+          -0.45
         ]
       ],
-      "note": "三大指数最大强弱差 1.09 个百分点，需继续观察科技权重和利率预期。"
+      "note": "三大指数最大强弱差 1.18 个百分点，需继续观察科技权重和利率预期。"
     },
     {
       "region": "宏观",
-      "status": "最近可得 · 2026-12-02 13:55:05",
+      "status": "最近可得 · 2026-12-03 01:27:07",
       "title": "输入型成本仍有压力",
       "metrics": [
         [
           "WTI原油",
-          87.03,
-          0.72
+          86.52,
+          0.12
         ],
         [
           "COMEX铜",
-          5.6042,
-          0.31
+          5.6522,
+          1.17
         ],
         [
           "COMEX黄金",
-          3616.91,
-          -0.3
+          3674.58,
+          1.29
         ]
       ],
       "note": "原油上行会增加制造业成本；铜价偏强有利于资源板块；黄金回落通常对应避险需求降温。"
@@ -2923,29 +2923,29 @@
   ],
   "marketRead": {
     "title": "成长修复，资源分化，外部风险仍在",
-    "text": "A股主要指数平均涨跌幅 +1.33%，自选股上涨家数 4/8。恒生科技相对恒生指数 -0.35 个百分点。WTI原油 +0.72%，COMEX铜 +0.31%，COMEX黄金 -0.30%。"
+    "text": "A股主要指数平均涨跌幅 +0.87%，自选股上涨家数 4/8。恒生科技相对恒生指数 -0.70 个百分点。WTI原油 +0.12%，COMEX铜 +1.17%，COMEX黄金 +1.29%。"
   },
   "dailyMainline": {
     "title": "成长修复，资源分化，外部风险仍在",
-    "text": "A股主要指数平均涨跌幅 +1.33%，自选股上涨家数 4/8。恒生科技相对恒生指数 -0.35 个百分点。WTI原油 +0.72%，COMEX铜 +0.31%，COMEX黄金 -0.30%。"
+    "text": "A股主要指数平均涨跌幅 +0.87%，自选股上涨家数 4/8。恒生科技相对恒生指数 -0.70 个百分点。WTI原油 +0.12%，COMEX铜 +1.17%，COMEX黄金 +1.29%。"
   },
-  "macroRelease": "自动快照生成于 2026-12-02 13:55。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
+  "macroRelease": "自动快照生成于 2026-12-03 01:27。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
   "marketNews": [
     [
-      "A股：上证 +0.64%，深证 +0.88%，创业板 +1.02%。",
-      "自动快照 · 2026-12-02 13:55"
+      "A股：上证 +0.40%，深证 +0.55%，创业板 +0.62%。",
+      "自动快照 · 2026-12-03 01:27"
     ],
     [
-      "港股：恒生指数 -0.75%，恒生科技 -1.10%。",
-      "自动快照 · 2026-12-02 13:55"
+      "港股：恒生指数 -0.60%，恒生科技 -1.30%。",
+      "自动快照 · 2026-12-03 01:27"
     ],
     [
-      "美股：道指 +0.22%，标普500 +0.81%，纳指 +1.31%。",
-      "自动快照 · 2026-12-02 13:55"
+      "美股：道指 +0.73%，标普500 +0.08%，纳指 -0.45%。",
+      "自动快照 · 2026-12-03 01:27"
     ],
     [
-      "商品：WTI +0.72%，布伦特 +0.67%，COMEX铜 +0.31%。",
-      "行情源 · 2026-12-02 13:55:05"
+      "商品：WTI +0.12%，布伦特 +0.04%，COMEX铜 +1.17%。",
+      "行情源 · 2026-12-03 01:27:07"
     ],
     [
       "自动任务不替代交易所公告；涉及公司订单、监管和重大事项时，应以正式公告为准。",
@@ -2961,25 +2961,25 @@
       "watch": "9.60 元支撑与 11.45 元压力"
     },
     {
-      "id": "603400",
-      "bias": "偏强",
-      "priority": 2,
-      "driver": "高端制造与设备需求",
-      "watch": "27.18 元支撑与 36.60 元压力"
-    },
-    {
       "id": "002384",
       "bias": "偏强",
-      "priority": 3,
+      "priority": 2,
       "driver": "PCB与精密制造",
       "watch": "66.04 元支撑与 100.86 元压力"
     },
     {
       "id": "603986",
       "bias": "偏强",
-      "priority": 4,
+      "priority": 3,
       "driver": "存储芯片与微控制器",
       "watch": "194.00 元支撑与 273.68 元压力"
+    },
+    {
+      "id": "603400",
+      "bias": "修复",
+      "priority": 4,
+      "driver": "高端制造与设备需求",
+      "watch": "27.18 元支撑与 36.60 元压力"
     },
     {
       "id": "002475",
@@ -3011,11 +3011,11 @@
     }
   ],
   "tomorrowAnalysis": {
-    "dateLabel": "12月3日 周四",
+    "dateLabel": "12月4日 周五",
     "bias": "震荡偏强",
-    "probability": 59,
+    "probability": 58,
     "summary": "市场结构偏多但指数尚未形成单边趋势，下一交易日更可能在支撑与压力之间反复确认。",
-    "openRange": "3650.8—3702.3",
+    "openRange": "3642.1—3693.4",
     "support1": "3653.22",
     "support2": "3455.04",
     "resistance1": "3701.59",
@@ -3026,7 +3026,7 @@
       {
         "tag": "基准",
         "title": "支撑上方震荡",
-        "probability": 59,
+        "probability": 58,
         "description": "指数在 3653.22—3701.59 区间内换手，板块继续分化。",
         "trigger": "守住 3653.22，成交额不明显萎缩"
       },
@@ -3040,18 +3040,18 @@
       {
         "tag": "谨慎",
         "title": "跌破支撑回踩",
-        "probability": 18,
+        "probability": 19,
         "description": "外围风险或高估值板块回落，指数跌破 3653.22。",
         "trigger": "放量跌破 3653.22 且 30 分钟内未收复"
       }
     ]
   },
   "globalIntelligence": {
-    "generatedAt": "2026-12-02 13:55",
-    "riskScore": 31,
+    "generatedAt": "2026-12-03 01:27",
+    "riskScore": 28,
     "riskLevel": "低",
     "summary": "今日信息主要集中在中国政策与市场、货币政策、能源与通胀。地缘与能源事件主要通过油价、通胀和利率预期影响股市。",
-    "marketView": "WTI原油 +0.72%，COMEX黄金 -0.30%。能源和避险资产若继续同步走强，权益市场短线更可能承压；反之成长板块弹性更大。",
+    "marketView": "WTI原油 +0.12%，COMEX黄金 +1.29%。黄金走强但油价没有同步上涨，当前更像避险需求和利率预期驱动，权益市场可能轮动而非全面下跌。",
     "events": [
       {
         "source": "国家统计局",
@@ -3117,12 +3117,13 @@
         "region": "欧洲"
       },
       {
-        "source": "MarketWatch",
-        "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-        "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-        "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+        "source": "OPEC动态（东方财富）",
+        "title": "沙特伊拉克否认伊退出OPEC传闻 称推迟产量决定为等待局势明朗",
+        "summary": "伊拉克若退出欧佩克——即便是暂时的——也将给该组织带来新的打击。 伊拉克是OPEC的创始成员国。该组织由伊朗、伊拉克、科威特、沙特阿拉伯和委内瑞拉于1960年在巴格达会议上共同创立，旨在定期开会决定产量目标以稳定石油市场。",
+        "url": "http://finance.eastmoney.com/a/202612023945188843.html",
+        "publishedAt": "12-02",
         "theme": "能源与通胀",
-        "titleZh": null,
+        "sourceType": "媒体聚合",
         "direction": "分化",
         "impact": "能源价格上升会提高运输和制造企业成本，同时利好油气开采、煤炭和油运；若油价持续高企，央行降息空间会被压缩。",
         "beneficiaries": [
@@ -3136,14 +3137,14 @@
           "可选消费"
         ],
         "judgement": "油价方向是后续通胀和利率预期的关键变量。",
-        "publishedAt": "12-02 08:30",
+        "titleZh": null,
         "region": "全球"
       },
       {
         "source": "MarketWatch",
-        "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-        "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-        "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+        "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+        "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
+        "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "分化",
@@ -3159,36 +3160,14 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-02 09:07",
+        "publishedAt": "12-03 00:46",
         "region": "全球"
       },
       {
         "source": "MarketWatch",
-        "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-        "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-        "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-        "theme": "科技产业链",
-        "titleZh": null,
-        "direction": "分化",
-        "impact": "芯片和AI公司更受订单、资本开支与估值影响；财报或行业需求不及预期时，半导体、服务器和光模块容易同步调整。",
-        "beneficiaries": [
-          "国产替代",
-          "低成本算力"
-        ],
-        "risks": [
-          "半导体",
-          "光模块",
-          "高估值软件"
-        ],
-        "judgement": "关注业绩指引能否覆盖当前高估值。",
-        "publishedAt": "12-02 06:03",
-        "region": "全球"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-        "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-        "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+        "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+        "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+        "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "偏利多风险资产",
@@ -3204,7 +3183,28 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-02 09:00",
+        "publishedAt": "12-03 00:31",
+        "region": "全球"
+      },
+      {
+        "source": "MarketWatch",
+        "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+        "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
+        "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+        "theme": "财报与公司",
+        "titleZh": null,
+        "direction": "局部利多",
+        "impact": "财报会改变市场对行业订单和盈利增速的判断，影响通常先集中在公司及直接供应链，再扩散到同行业估值。",
+        "beneficiaries": [
+          "业绩超预期公司",
+          "上游设备"
+        ],
+        "risks": [
+          "指引下修公司",
+          "高库存产业链"
+        ],
+        "judgement": "不只看同比利润，还要看下一季度指引和现金流。",
+        "publishedAt": "12-03 00:00",
         "region": "全球"
       }
     ],
@@ -3230,6 +3230,17 @@
         "sourceType": "官方",
         "impact": "官方信息会改变市场对经济、流动性和监管环境的预期；需要结合数据是否超预期判断方向。",
         "judgement": "短线等待政策细节和成交量确认。"
+      },
+      {
+        "source": "中国证监会",
+        "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为 公布4起典型案例",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
+        "publishedAt": "11-20",
+        "theme": "中国政策与市场",
+        "direction": "局部利空",
+        "sourceType": "官方",
+        "impact": "监管处罚和风险提示通常先影响涉事公司或行业，严重时可能压低相关板块的风险偏好。",
+        "judgement": "先核查是否涉及自选股及其供应链。"
       },
       {
         "source": "上海证券交易所",
