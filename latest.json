@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03 18:21",
+  "generatedAt": "2026-12-04 05:33",
   "marketGroups": [
     {
       "title": "A股",
@@ -45,7 +45,7 @@
           "name": "恒生指数",
           "value": 22536.62,
           "pct": -0.56,
-          "time": "2026/12/03 18:06:19"
+          "time": "2026/12/03 18:31:19"
         },
         {
           "symbol": "hkHSTECH",
@@ -58,28 +58,28 @@
     },
     {
       "title": "美股",
-      "status": "收盘 · 12/02 美东",
+      "status": "收盘 · 12/03 美东",
       "rows": [
         {
           "symbol": "usDJI",
           "name": "道琼斯",
-          "value": 51257.32,
-          "pct": 0.63,
-          "time": "2026-12-02 16:30:11"
+          "value": 51156.87,
+          "pct": -0.2,
+          "time": "2026-12-03 16:20:01"
         },
         {
           "symbol": "usINX",
           "name": "标普500",
-          "value": 7401.26,
-          "pct": -0.04,
-          "time": "2026-12-02 16:29:45"
+          "value": 7405.98,
+          "pct": 0.06,
+          "time": "2026-12-03 16:20:01"
         },
         {
           "symbol": "usIXIC",
           "name": "纳斯达克",
-          "value": 24689.01,
-          "pct": -0.45,
-          "time": "2026-12-02 17:15:59"
+          "value": 24773.02,
+          "pct": 0.34,
+          "time": "2026-12-03 16:33:30"
         }
       ]
     }
@@ -87,26 +87,26 @@
   "macro": [
     {
       "symbol": "102.CL00Y",
-      "value": 85.86,
-      "pct": -1.3,
+      "value": 84.27,
+      "pct": -3.12,
       "note": "美元/桶"
     },
     {
       "symbol": "112.B00Y",
-      "value": 93.98,
-      "pct": -1.41,
+      "value": 92.79,
+      "pct": -2.66,
       "note": "美元/桶"
     },
     {
       "symbol": "101.GC00Y",
-      "value": 3750.08,
-      "pct": 1.92,
+      "value": 3766.62,
+      "pct": 2.37,
       "note": "美元/盎司"
     },
     {
       "symbol": "101.HG00Y",
-      "value": 5.6844,
-      "pct": 0.25,
+      "value": 5.6885,
+      "pct": 0.32,
       "note": "美元/磅"
     }
   ],
@@ -141,7 +141,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 26.09 元，较昨收 +0.81%，收盘位于日内振幅的 53% 位置。当前 RSI(14) 约 47.3，MACD柱体为 +0.766；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 26.09 元，较昨收 +0.81%，收盘位于日内振幅的 53% 位置。当前 RSI(14) 约 47.3，MACD柱体为 +0.768；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -481,7 +481,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 10.59 元，较昨收 +0.00%，收盘位于日内振幅的 59% 位置。当前 RSI(14) 约 51.8，MACD柱体为 +0.137；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 10.59 元，较昨收 +0.00%，收盘位于日内振幅的 59% 位置。当前 RSI(14) 约 51.8，MACD柱体为 +0.138；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -821,7 +821,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 32.58 元，较昨收 +0.77%，收盘位于日内振幅的 53% 位置。当前 RSI(14) 约 43.0，MACD柱体为 +1.156；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 32.58 元，较昨收 +0.77%，收盘位于日内振幅的 53% 位置。当前 RSI(14) 约 43.0，MACD柱体为 +1.157；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -1161,7 +1161,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 50.04 元，较昨收 +0.87%，收盘位于日内振幅的 59% 位置。当前 RSI(14) 约 50.1，MACD柱体为 +0.645；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 50.04 元，较昨收 +0.87%，收盘位于日内振幅的 59% 位置。当前 RSI(14) 约 50.1，MACD柱体为 +0.647；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -1501,7 +1501,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "MA20",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 24.70 元，较昨收 +1.81%，收盘位于日内振幅的 84% 位置。当前 RSI(14) 约 38.9，MACD柱体为 +0.308；仍低于 MA20，趋势仍需确认。",
+      "thesis": "今日收盘 24.70 元，较昨收 +1.81%，收盘位于日内振幅的 84% 位置。当前 RSI(14) 约 38.9，MACD柱体为 +0.309；仍低于 MA20，趋势仍需确认。",
       "signals": [
         [
           "收盘位置",
@@ -1841,7 +1841,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 89.09 元，较昨收 +0.01%，收盘位于日内振幅的 36% 位置。当前 RSI(14) 约 55.3，MACD柱体为 +9.032；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 89.09 元，较昨收 +0.01%，收盘位于日内振幅的 36% 位置。当前 RSI(14) 约 55.3，MACD柱体为 +9.022；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -2521,7 +2521,7 @@
       "supportLabel": "近10日低点",
       "resistanceLabel": "20日高点",
       "resistance2Label": "中期压力",
-      "thesis": "今日收盘 240.92 元，较昨收 -2.05%，收盘位于日内振幅的 36% 位置。当前 RSI(14) 约 48.0，MACD柱体为 +13.640；已站上 MA20，趋势改善。",
+      "thesis": "今日收盘 240.92 元，较昨收 -2.05%，收盘位于日内振幅的 36% 位置。当前 RSI(14) 约 48.0，MACD柱体为 +13.623；已站上 MA20，趋势改善。",
       "signals": [
         [
           "收盘位置",
@@ -2876,46 +2876,46 @@
     },
     {
       "region": "美股",
-      "status": "收盘 · 12/02 美东",
-      "title": "分化加剧",
+      "status": "收盘 · 12/03 美东",
+      "title": "整体波动有限",
       "metrics": [
         [
           "道琼斯",
-          51257.32,
-          0.63
+          51156.87,
+          -0.2
         ],
         [
           "标普500",
-          7401.26,
-          -0.04
+          7405.98,
+          0.06
         ],
         [
           "纳斯达克",
-          24689.01,
-          -0.45
+          24773.02,
+          0.34
         ]
       ],
-      "note": "三大指数最大强弱差 1.08 个百分点，需继续观察科技权重和利率预期。"
+      "note": "三大指数最大强弱差 0.54 个百分点，需继续观察科技权重和利率预期。"
     },
     {
       "region": "宏观",
-      "status": "最近可得 · 2026-12-03 18:21:04",
+      "status": "最近可得 · 2026-12-04 05:33:08",
       "title": "大宗价格压力缓和",
       "metrics": [
         [
           "WTI原油",
-          85.86,
-          -1.3
+          84.27,
+          -3.12
         ],
         [
           "COMEX铜",
-          5.6844,
-          0.25
+          5.6885,
+          0.32
         ],
         [
           "COMEX黄金",
-          3750.08,
-          1.92
+          3766.62,
+          2.37
         ]
       ],
       "note": "原油上行会增加制造业成本；铜价偏强有利于资源板块；黄金回落通常对应避险需求降温。"
@@ -2923,29 +2923,29 @@
   ],
   "marketRead": {
     "title": "市场承压，优先等待支撑确认",
-    "text": "A股主要指数平均涨跌幅 -0.55%，自选股上涨家数 5/8。恒生科技相对恒生指数 -0.08 个百分点。WTI原油 -1.30%，COMEX铜 +0.25%，COMEX黄金 +1.92%。"
+    "text": "A股主要指数平均涨跌幅 -0.55%，自选股上涨家数 5/8。恒生科技相对恒生指数 -0.08 个百分点。WTI原油 -3.12%，COMEX铜 +0.32%，COMEX黄金 +2.37%。"
   },
   "dailyMainline": {
     "title": "市场承压，优先等待支撑确认",
-    "text": "A股主要指数平均涨跌幅 -0.55%，自选股上涨家数 5/8。恒生科技相对恒生指数 -0.08 个百分点。WTI原油 -1.30%，COMEX铜 +0.25%，COMEX黄金 +1.92%。"
+    "text": "A股主要指数平均涨跌幅 -0.55%，自选股上涨家数 5/8。恒生科技相对恒生指数 -0.08 个百分点。WTI原油 -3.12%，COMEX铜 +0.32%，COMEX黄金 +2.37%。"
   },
-  "macroRelease": "自动快照生成于 2026-12-03 18:21。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
+  "macroRelease": "自动快照生成于 2026-12-04 05:33。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
   "marketNews": [
     [
       "A股：上证 -0.10%，深证 -0.25%，创业板 -0.80%。",
-      "自动快照 · 2026-12-03 18:21"
+      "自动快照 · 2026-12-04 05:33"
     ],
     [
       "港股：恒生指数 -0.56%，恒生科技 -0.64%。",
-      "自动快照 · 2026-12-03 18:21"
+      "自动快照 · 2026-12-04 05:33"
     ],
     [
-      "美股：道指 +0.63%，标普500 -0.04%，纳指 -0.45%。",
-      "自动快照 · 2026-12-03 18:21"
+      "美股：道指 -0.20%，标普500 +0.06%，纳指 +0.34%。",
+      "自动快照 · 2026-12-04 05:33"
     ],
     [
-      "商品：WTI -1.30%，布伦特 -1.41%，COMEX铜 +0.25%。",
-      "行情源 · 2026-12-03 18:21:04"
+      "商品：WTI -3.12%，布伦特 -2.66%，COMEX铜 +0.32%。",
+      "行情源 · 2026-12-04 05:33:08"
     ],
     [
       "自动任务不替代交易所公告；涉及公司订单、监管和重大事项时，应以正式公告为准。",
@@ -3011,7 +3011,7 @@
     }
   ],
   "tomorrowAnalysis": {
-    "dateLabel": "12月4日 周五",
+    "dateLabel": "12月7日 周一",
     "bias": "区间震荡",
     "probability": 48,
     "summary": "指数与板块分化，方向性不足，下一交易日重点看成交量能否打破平衡。",
@@ -3047,12 +3047,36 @@
     ]
   },
   "globalIntelligence": {
-    "generatedAt": "2026-12-03 18:21",
+    "generatedAt": "2026-12-04 05:33",
     "riskScore": 56,
     "riskLevel": "中高",
     "summary": "今日信息主要集中在地缘政治、中国政策与市场。地缘与能源事件主要通过油价、通胀和利率预期影响股市。",
-    "marketView": "WTI原油 -1.30%，COMEX黄金 +1.92%。黄金走强但油价没有同步上涨，当前更像避险需求和利率预期驱动，权益市场可能轮动而非全面下跌。",
+    "marketView": "WTI原油 -3.12%，COMEX黄金 +2.37%。黄金走强但油价没有同步上涨，当前更像避险需求和利率预期驱动，权益市场可能轮动而非全面下跌。",
     "events": [
+      {
+        "source": "联合国新闻",
+        "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+        "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+        "theme": "地缘政治",
+        "titleZh": null,
+        "direction": "偏利空风险资产",
+        "impact": "地缘冲突或安全真空会先抬高原油、黄金和航运的风险溢价；若持续升级，通胀预期可能上升，并压制高估值成长股。",
+        "beneficiaries": [
+          "原油",
+          "黄金",
+          "军工",
+          "油运"
+        ],
+        "risks": [
+          "航空",
+          "化工下游",
+          "高估值成长"
+        ],
+        "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
+        "publishedAt": "12-03 20:00",
+        "region": "非洲"
+      },
       {
         "source": "联合国新闻",
         "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
@@ -3075,30 +3099,6 @@
         ],
         "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
         "publishedAt": "12-02 20:00",
-        "region": "中东"
-      },
-      {
-        "source": "联合国新闻",
-        "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-        "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-        "theme": "地缘政治",
-        "titleZh": null,
-        "direction": "偏利空风险资产",
-        "impact": "地缘冲突或安全真空会先抬高原油、黄金和航运的风险溢价；若持续升级，通胀预期可能上升，并压制高估值成长股。",
-        "beneficiaries": [
-          "原油",
-          "黄金",
-          "军工",
-          "油运"
-        ],
-        "risks": [
-          "航空",
-          "化工下游",
-          "高估值成长"
-        ],
-        "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
-        "publishedAt": "12-01 20:00",
         "region": "中东"
       },
       {
@@ -3190,9 +3190,9 @@
       },
       {
         "source": "MarketWatch",
-        "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
-        "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
-        "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
+        "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+        "summary": "Investor overconfidence may signal the top of a bull market",
+        "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "分化",
@@ -3208,7 +3208,7 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-03 18:01",
+        "publishedAt": "12-04 05:29",
         "region": "全球"
       }
     ],
@@ -3234,17 +3234,6 @@
         "sourceType": "官方",
         "impact": "官方信息会改变市场对经济、流动性和监管环境的预期；需要结合数据是否超预期判断方向。",
         "judgement": "短线等待政策细节和成交量确认。"
-      },
-      {
-        "source": "中国证监会",
-        "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为 公布4起典型案例",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
-        "publishedAt": "11-20",
-        "theme": "中国政策与市场",
-        "direction": "局部利空",
-        "sourceType": "官方",
-        "impact": "监管处罚和风险提示通常先影响涉事公司或行业，严重时可能压低相关板块的风险偏好。",
-        "judgement": "先核查是否涉及自选股及其供应链。"
       },
       {
         "source": "上海证券交易所",
