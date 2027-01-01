@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01 00:31",
+  "generatedAt": "2027-01-01 10:45",
   "marketGroups": [
     {
       "title": "A股",
@@ -58,28 +58,28 @@
     },
     {
       "title": "美股",
-      "status": "盘中 · 12/31 美东",
+      "status": "收盘 · 12/31 美东",
       "rows": [
         {
           "symbol": "usDJI",
           "name": "道琼斯",
-          "value": 49414.1,
-          "pct": -1.1,
-          "time": "2026-12-31 11:31:00"
+          "value": 49520.78,
+          "pct": -0.88,
+          "time": "2026-12-31 16:30:41"
         },
         {
           "symbol": "usINX",
           "name": "标普500",
-          "value": 7243.72,
-          "pct": -1.2,
-          "time": "2026-12-31 11:31:00"
+          "value": 7265.61,
+          "pct": -0.9,
+          "time": "2026-12-31 16:30:26"
         },
         {
           "symbol": "usIXIC",
           "name": "纳斯达克",
-          "value": 24373.05,
-          "pct": -1.44,
-          "time": "2026-12-31 11:31:00"
+          "value": 24493.17,
+          "pct": -0.96,
+          "time": "2026-12-31 17:15:59"
         }
       ]
     }
@@ -87,26 +87,26 @@
   "macro": [
     {
       "symbol": "102.CL00Y",
-      "value": 80.95,
-      "pct": 6.01,
+      "value": 80.74,
+      "pct": 5.74,
       "note": "美元/桶"
     },
     {
       "symbol": "112.B00Y",
-      "value": 89.92,
-      "pct": 6.64,
+      "value": 90.17,
+      "pct": 6.93,
       "note": "美元/桶"
     },
     {
       "symbol": "101.GC00Y",
-      "value": 3587.1,
-      "pct": 1.51,
+      "value": 3590.27,
+      "pct": 1.6,
       "note": "美元/盎司"
     },
     {
       "symbol": "101.HG00Y",
-      "value": 6.0756,
-      "pct": 10.88,
+      "value": 6.073,
+      "pct": 10.83,
       "note": "美元/磅"
     }
   ],
@@ -2876,46 +2876,46 @@
     },
     {
       "region": "美股",
-      "status": "盘中 · 12/31 美东",
+      "status": "收盘 · 12/31 美东",
       "title": "整体波动有限",
       "metrics": [
         [
           "道琼斯",
-          49414.1,
-          -1.1
+          49520.78,
+          -0.88
         ],
         [
           "标普500",
-          7243.72,
-          -1.2
+          7265.61,
+          -0.9
         ],
         [
           "纳斯达克",
-          24373.05,
-          -1.44
+          24493.17,
+          -0.96
         ]
       ],
-      "note": "三大指数最大强弱差 0.34 个百分点，需继续观察科技权重和利率预期。"
+      "note": "三大指数最大强弱差 0.08 个百分点，需继续观察科技权重和利率预期。"
     },
     {
       "region": "宏观",
-      "status": "最近可得 · 2027-01-01 00:31:03",
+      "status": "最近可得 · 2027-01-01 05:59:58",
       "title": "输入型成本仍有压力",
       "metrics": [
         [
           "WTI原油",
-          80.95,
-          6.01
+          80.74,
+          5.74
         ],
         [
           "COMEX铜",
-          6.0756,
-          10.88
+          6.073,
+          10.83
         ],
         [
           "COMEX黄金",
-          3587.1,
-          1.51
+          3590.27,
+          1.6
         ]
       ],
       "note": "原油上行会增加制造业成本；铜价偏强有利于资源板块；黄金回落通常对应避险需求降温。"
@@ -2923,29 +2923,29 @@
   ],
   "marketRead": {
     "title": "成长修复，资源分化，外部风险仍在",
-    "text": "A股主要指数平均涨跌幅 +1.40%，自选股上涨家数 8/8。恒生科技相对恒生指数 -0.13 个百分点。WTI原油 +6.01%，COMEX铜 +10.88%，COMEX黄金 +1.51%。"
+    "text": "A股主要指数平均涨跌幅 +1.40%，自选股上涨家数 8/8。恒生科技相对恒生指数 -0.13 个百分点。WTI原油 +5.74%，COMEX铜 +10.83%，COMEX黄金 +1.60%。"
   },
   "dailyMainline": {
     "title": "成长修复，资源分化，外部风险仍在",
-    "text": "A股主要指数平均涨跌幅 +1.40%，自选股上涨家数 8/8。恒生科技相对恒生指数 -0.13 个百分点。WTI原油 +6.01%，COMEX铜 +10.88%，COMEX黄金 +1.51%。"
+    "text": "A股主要指数平均涨跌幅 +1.40%，自选股上涨家数 8/8。恒生科技相对恒生指数 -0.13 个百分点。WTI原油 +5.74%，COMEX铜 +10.83%，COMEX黄金 +1.60%。"
   },
-  "macroRelease": "自动快照生成于 2027-01-01 00:31。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
+  "macroRelease": "自动快照生成于 2027-01-01 10:45。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
   "marketNews": [
     [
       "A股：上证 +0.76%，深证 +1.68%，创业板 +1.45%。",
-      "自动快照 · 2027-01-01 00:31"
+      "自动快照 · 2027-01-01 10:45"
     ],
     [
       "港股：恒生指数 +0.22%，恒生科技 +0.09%。",
-      "自动快照 · 2027-01-01 00:31"
+      "自动快照 · 2027-01-01 10:45"
     ],
     [
-      "美股：道指 -1.10%，标普500 -1.20%，纳指 -1.44%。",
-      "自动快照 · 2027-01-01 00:31"
+      "美股：道指 -0.88%，标普500 -0.90%，纳指 -0.96%。",
+      "自动快照 · 2027-01-01 10:45"
     ],
     [
-      "商品：WTI +6.01%，布伦特 +6.64%，COMEX铜 +10.88%。",
-      "行情源 · 2027-01-01 00:31:03"
+      "商品：WTI +5.74%，布伦特 +6.93%，COMEX铜 +10.83%。",
+      "行情源 · 2027-01-01 05:59:58"
     ],
     [
       "自动任务不替代交易所公告；涉及公司订单、监管和重大事项时，应以正式公告为准。",
@@ -3047,12 +3047,60 @@
     ]
   },
   "globalIntelligence": {
-    "generatedAt": "2027-01-01 00:31",
-    "riskScore": 36,
-    "riskLevel": "中等",
-    "summary": "今日信息主要集中在中国政策与市场、全球市场。地缘与能源事件主要通过油价、通胀和利率预期影响股市。",
-    "marketView": "WTI原油 +6.01%，COMEX黄金 +1.51%。能源和避险资产若继续同步走强，权益市场短线更可能承压；反之成长板块弹性更大。",
+    "generatedAt": "2027-01-01 10:45",
+    "riskScore": 72,
+    "riskLevel": "高",
+    "summary": "今日信息主要集中在地缘政治、中国政策与市场。地缘与能源事件主要通过油价、通胀和利率预期影响股市。",
+    "marketView": "WTI原油 +5.74%，COMEX黄金 +1.60%。能源和避险资产若继续同步走强，权益市场短线更可能承压；反之成长板块弹性更大。",
     "events": [
+      {
+        "source": "联合国新闻",
+        "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+        "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+        "theme": "地缘政治",
+        "titleZh": null,
+        "direction": "偏利空风险资产",
+        "impact": "地缘冲突或安全真空会先抬高原油、黄金和航运的风险溢价；若持续升级，通胀预期可能上升，并压制高估值成长股。",
+        "beneficiaries": [
+          "原油",
+          "黄金",
+          "军工",
+          "油运"
+        ],
+        "risks": [
+          "航空",
+          "化工下游",
+          "高估值成长"
+        ],
+        "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
+        "publishedAt": "12-31 20:00",
+        "region": "中东"
+      },
+      {
+        "source": "联合国新闻",
+        "title": "Gaza and West Bank: Palestinians still facing death and violence",
+        "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+        "theme": "地缘政治",
+        "titleZh": null,
+        "direction": "偏利空风险资产",
+        "impact": "地缘冲突或安全真空会先抬高原油、黄金和航运的风险溢价；若持续升级，通胀预期可能上升，并压制高估值成长股。",
+        "beneficiaries": [
+          "原油",
+          "黄金",
+          "军工",
+          "油运"
+        ],
+        "risks": [
+          "航空",
+          "化工下游",
+          "高估值成长"
+        ],
+        "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
+        "publishedAt": "12-31 20:00",
+        "region": "中东"
+      },
       {
         "source": "国家统计局",
         "title": "2025年全国专利密集型产业增加值数据公告",
@@ -3094,10 +3142,10 @@
         "region": "中国"
       },
       {
-        "source": "MarketWatch",
-        "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-        "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-        "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+        "source": "东方财富",
+        "title": "【焦点复盘】双创指数低开高走涨超1.4%，全市场近150股涨逾9%，铜矿股强势爆发",
+        "summary": "财联社12月31日讯，今日77股涨停，19股炸板，封板率80%。中新赛克、天普股份、吉大正元3连板，天融信12天7板，证通电子11天4板，征和工业6天3板，格尔软件9天3板。三大指数全天低开高走，深成指、创业板指、科创50均涨超1.4%。沪深两市成交1.31万亿元，较上一日放量592",
+        "url": "https://finance.eastmoney.com/a/202612313969253282.html",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "分化",
@@ -3113,14 +3161,38 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 23:37",
+        "publishedAt": "12-31 17:22",
         "region": "全球"
       },
       {
-        "source": "MarketWatch",
-        "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-        "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-        "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+        "source": "联合国新闻",
+        "title": "Gaza farmers slowly return to damaged fields",
+        "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+        "theme": "地缘政治",
+        "titleZh": null,
+        "direction": "偏利空风险资产",
+        "impact": "地缘冲突或安全真空会先抬高原油、黄金和航运的风险溢价；若持续升级，通胀预期可能上升，并压制高估值成长股。",
+        "beneficiaries": [
+          "原油",
+          "黄金",
+          "军工",
+          "油运"
+        ],
+        "risks": [
+          "航空",
+          "化工下游",
+          "高估值成长"
+        ],
+        "judgement": "短线偏防守；关注冲突是否扩大到能源运输通道。",
+        "publishedAt": "12-31 20:00",
+        "region": "中东"
+      },
+      {
+        "source": "东方财富",
+        "title": "每日复盘：沪指重回3600收官 网络安全主线爆发",
+        "summary": "完整复盘报告及行情数据分析已生成，请扫二维码，获取您的专属深度解读。",
+        "url": "https://stock.eastmoney.com/a/202612313969154443.html",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "分化",
@@ -3136,76 +3208,7 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 23:32",
-        "region": "全球"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-        "summary": "Critics are raising concerns about denials of care and lack of information about appeals.",
-        "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-        "theme": "全球市场",
-        "titleZh": null,
-        "direction": "分化",
-        "impact": "风险偏好改善有利于股票和高收益债；但若上涨主要来自政策预期，仍需后续经济数据和企业盈利确认。",
-        "beneficiaries": [
-          "权益市场",
-          "周期股",
-          "高收益债"
-        ],
-        "risks": [
-          "黄金",
-          "美债",
-          "防御板块"
-        ],
-        "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 23:03",
-        "region": "全球"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-        "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-        "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-        "theme": "全球市场",
-        "titleZh": null,
-        "direction": "分化",
-        "impact": "风险偏好改善有利于股票和高收益债；但若上涨主要来自政策预期，仍需后续经济数据和企业盈利确认。",
-        "beneficiaries": [
-          "权益市场",
-          "周期股",
-          "高收益债"
-        ],
-        "risks": [
-          "黄金",
-          "美债",
-          "防御板块"
-        ],
-        "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 22:46",
-        "region": "全球"
-      },
-      {
-        "source": "MarketWatch",
-        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-        "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-        "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-        "theme": "全球市场",
-        "titleZh": null,
-        "direction": "偏利多风险资产",
-        "impact": "风险偏好改善有利于股票和高收益债；但若上涨主要来自政策预期，仍需后续经济数据和企业盈利确认。",
-        "beneficiaries": [
-          "权益市场",
-          "周期股",
-          "高收益债"
-        ],
-        "risks": [
-          "黄金",
-          "美债",
-          "防御板块"
-        ],
-        "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 22:43",
+        "publishedAt": "12-31 15:28",
         "region": "全球"
       }
     ],
