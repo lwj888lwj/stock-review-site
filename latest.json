@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01 10:45",
+  "generatedAt": "2027-01-02 00:48",
   "marketGroups": [
     {
       "title": "A股",
@@ -2929,19 +2929,19 @@
     "title": "成长修复，资源分化，外部风险仍在",
     "text": "A股主要指数平均涨跌幅 +1.40%，自选股上涨家数 8/8。恒生科技相对恒生指数 -0.13 个百分点。WTI原油 +5.74%，COMEX铜 +10.83%，COMEX黄金 +1.60%。"
   },
-  "macroRelease": "自动快照生成于 2027-01-01 10:45。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
+  "macroRelease": "自动快照生成于 2027-01-02 00:48。宏观日历与公司公告未由本任务抓取，涉及最新事件请以官方发布为准。",
   "marketNews": [
     [
       "A股：上证 +0.76%，深证 +1.68%，创业板 +1.45%。",
-      "自动快照 · 2027-01-01 10:45"
+      "自动快照 · 2027-01-02 00:48"
     ],
     [
       "港股：恒生指数 +0.22%，恒生科技 +0.09%。",
-      "自动快照 · 2027-01-01 10:45"
+      "自动快照 · 2027-01-02 00:48"
     ],
     [
       "美股：道指 -0.88%，标普500 -0.90%，纳指 -0.96%。",
-      "自动快照 · 2027-01-01 10:45"
+      "自动快照 · 2027-01-02 00:48"
     ],
     [
       "商品：WTI +5.74%，布伦特 +6.93%，COMEX铜 +10.83%。",
@@ -3047,7 +3047,7 @@
     ]
   },
   "globalIntelligence": {
-    "generatedAt": "2027-01-01 10:45",
+    "generatedAt": "2027-01-02 00:48",
     "riskScore": 72,
     "riskLevel": "高",
     "summary": "今日信息主要集中在地缘政治、中国政策与市场。地缘与能源事件主要通过油价、通胀和利率预期影响股市。",
@@ -3142,10 +3142,10 @@
         "region": "中国"
       },
       {
-        "source": "东方财富",
-        "title": "【焦点复盘】双创指数低开高走涨超1.4%，全市场近150股涨逾9%，铜矿股强势爆发",
-        "summary": "财联社12月31日讯，今日77股涨停，19股炸板，封板率80%。中新赛克、天普股份、吉大正元3连板，天融信12天7板，证通电子11天4板，征和工业6天3板，格尔软件9天3板。三大指数全天低开高走，深成指、创业板指、科创50均涨超1.4%。沪深两市成交1.31万亿元，较上一日放量592",
-        "url": "https://finance.eastmoney.com/a/202612313969253282.html",
+        "source": "联合国新闻",
+        "title": "Security Council LIVE: US attack on Cuba",
+        "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
         "theme": "全球市场",
         "titleZh": null,
         "direction": "分化",
@@ -3161,7 +3161,7 @@
           "防御板块"
         ],
         "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 17:22",
+        "publishedAt": "12-29 20:00",
         "region": "全球"
       },
       {
@@ -3189,27 +3189,24 @@
         "region": "中东"
       },
       {
-        "source": "东方财富",
-        "title": "每日复盘：沪指重回3600收官 网络安全主线爆发",
-        "summary": "完整复盘报告及行情数据分析已生成，请扫二维码，获取您的专属深度解读。",
-        "url": "https://stock.eastmoney.com/a/202612313969154443.html",
-        "theme": "全球市场",
-        "titleZh": null,
-        "direction": "分化",
-        "impact": "风险偏好改善有利于股票和高收益债；但若上涨主要来自政策预期，仍需后续经济数据和企业盈利确认。",
+        "source": "深圳证券交易所",
+        "title": "深交所完善LOF相关安排 助力基金市场平稳健康发展",
+        "url": "https://www.szse.cn/aboutus/trends/news/t20261231_624611.html",
+        "summary": "",
+        "publishedAt": "12-31",
+        "theme": "中国政策与市场",
+        "sourceType": "官方",
+        "direction": "中性等待",
+        "impact": "官方信息会改变市场对经济、流动性和监管环境的预期；需要结合数据是否超预期判断方向。",
         "beneficiaries": [
-          "权益市场",
-          "周期股",
-          "高收益债"
+          "政策受益方向"
         ],
         "risks": [
-          "黄金",
-          "美债",
-          "防御板块"
+          "预期落空板块"
         ],
-        "judgement": "短线偏强，但持续性取决于成交量和盈利预期。",
-        "publishedAt": "12-31 15:28",
-        "region": "全球"
+        "judgement": "短线等待政策细节和成交量确认。",
+        "titleZh": null,
+        "region": "中国"
       }
     ],
     "officialUpdates": [
